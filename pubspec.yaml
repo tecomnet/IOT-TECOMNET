@@ -1,0 +1,34 @@
+name: iot
+description: "A new Flutter project."
+
+publish_to: 'none' 
+
+version: 1.0.0+2
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  webview_flutter: ^4.0.7
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icons/ic_launcher.jpeg"
+  adaptive_icon_foreground: "assets/icons/ic_launcher_foreground.jpeg"
+  adaptive_icon_background: "#ffffff"
+  min_sdk_android: 21
+
+  
+flutter:
+  uses-material-design: true
